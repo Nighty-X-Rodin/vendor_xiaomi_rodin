@@ -298,6 +298,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/c2.dolby.hevc.dec.so",
             ],
             shared_libs: [
+                "libcodec2_shim_blockpool",
                 "libdolbyottcameracontrol",
                 "libsensorndkbridge",
                 "android.hardware.media.c2-V1-ndk",
@@ -350,6 +351,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/c2.dolby.hevc.sec.dec.so",
             ],
             shared_libs: [
+                "libcodec2_shim_blockpool",
                 "libdolbyottcameracontrol",
                 "libsensorndkbridge",
                 "android.hardware.media.c2-V1-ndk",
