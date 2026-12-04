@@ -25,7 +25,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libbinder_ndk",
-                "android.hardware.audio.core-V3-ndk",
+                "android.hardware.audio.core-V4-ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -29003,6 +29003,36 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libaed",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/libaed.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "libselinux",
+                "libbase",
+                "libunwindstack",
+                "liblog",
+                "libz",
+                "libc",
+                "libdl",
+                "libm",
+                "libc++",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libapu_mdw_ext.mtk",
     owner: "xiaomi",
     strip: {
@@ -29062,40 +29092,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libapuwareapusys.mtk",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/system_ext/lib64/libapuwareapusys.mtk.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libion",
-                "libutils",
-                "libcutils",
-                "libhidlbase",
-                "libfmq",
-                "vendor.mediatek.hardware.apuware.apusys@1.0",
-                "android.hidl.allocator@1.0",
-                "android.hidl.memory@1.0",
-                "libhidlmemory",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    system_ext_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libapuwareapusys_v2.mtk",
     owner: "xiaomi",
     strip: {
@@ -29108,12 +29104,10 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "liblog",
-                "libion",
                 "libutils",
                 "libcutils",
                 "libhidlbase",
                 "libbinder_ndk",
-                "libandroid",
                 "libfmq",
                 "vendor.mediatek.hardware.apuware.apusys@2.0",
                 "vendor.mediatek.hardware.apuware.apusys@2.1",
@@ -29148,7 +29142,6 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "liblog",
-                "libion",
                 "libutils",
                 "libcutils",
                 "libhidlbase",
@@ -29156,36 +29149,6 @@ cc_prebuilt_library_shared {
                 "android.hidl.allocator@1.0",
                 "android.hidl.memory@1.0",
                 "libhidlmemory",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    system_ext_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libapuwareutils.mtk",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/system_ext/lib64/libapuwareutils.mtk.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libion",
-                "libutils",
-                "libcutils",
-                "libhidlbase",
-                "vendor.mediatek.hardware.apuware.utils@1.0",
                 "libc++",
                 "libc",
                 "libm",
@@ -29212,7 +29175,6 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libbinder_ndk",
                 "liblog",
-                "libion",
                 "libutils",
                 "libcutils",
                 "libhidlbase",
@@ -29222,40 +29184,6 @@ cc_prebuilt_library_shared {
                 "android.hidl.memory@1.0",
                 "libhidlmemory",
                 "android.hidl.allocator@1.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    system_ext_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libapuwarexrp.mtk",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/system_ext/lib64/libapuwarexrp.mtk.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libion",
-                "libutils",
-                "libcutils",
-                "libhidlbase",
-                "libfmq",
-                "vendor.mediatek.hardware.apuware.xrp@1.0",
-                "android.hidl.allocator@1.0",
-                "android.hidl.memory@1.0",
-                "libhidlmemory",
                 "libc++",
                 "libc",
                 "libm",
@@ -29281,12 +29209,10 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "liblog",
-                "libion",
                 "libutils",
                 "libcutils",
                 "libhidlbase",
                 "libbinder_ndk",
-                "libandroid",
                 "libfmq",
                 "vendor.mediatek.hardware.apuware.xrp@2.0",
                 "vendor.mediatek.hardware.apuware.xrp-V1-ndk",
@@ -29371,9 +29297,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libbase",
                 "liblog",
-                "libion",
                 "libcutils",
-                "libcrypto",
                 "libmvpu_clc_mvpu_elf.mtk",
                 "libc++",
                 "libc",
@@ -29401,7 +29325,6 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libbase",
                 "liblog",
-                "libion",
                 "libcutils",
                 "libmvpu_clc_14_mvpu_elf_25.mtk",
                 "libc++",
@@ -29426,6 +29349,33 @@ cc_prebuilt_library_shared {
         android_arm64: {
             srcs: [
                 "proprietary/system_ext/lib64/libmvpu_cic_ci_compiler_30.mtk.so",
+            ],
+            shared_libs: [
+                "libbase",
+                "liblog",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libmvpu_cic_ci_compiler_31.mtk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/libmvpu_cic_ci_compiler_31.mtk.so",
             ],
             shared_libs: [
                 "libbase",
@@ -29677,6 +29627,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "liblog",
                 "libcutils",
+                "libaed",
                 "libc++",
                 "libc",
                 "libm",
@@ -29702,7 +29653,6 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libbase",
-                "libion",
                 "liblog",
                 "libcutils",
                 "libapuwareapusys_v2.mtk",
@@ -29787,6 +29737,35 @@ cc_prebuilt_library_shared {
         android_arm64: {
             srcs: [
                 "proprietary/system_ext/lib64/libmvpu_engine_30.mtk.so",
+            ],
+            shared_libs: [
+                "libbase",
+                "liblog",
+                "libcutils",
+                "libapuwareapusys_v2.mtk",
+                "libmvpu_config.mtk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libmvpu_engine_31.mtk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/libmvpu_engine_31.mtk.so",
             ],
             shared_libs: [
                 "libbase",
@@ -29951,6 +29930,34 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libmvpu_pattern_31.mtk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/libmvpu_pattern_31.mtk.so",
+            ],
+            shared_libs: [
+                "libbase",
+                "libcutils",
+                "libmvpu_config.mtk",
+                "libmvpu_engine_31.mtk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libmvpu_pattern_pub.mtk",
     owner: "xiaomi",
     strip: {
@@ -29993,7 +30000,6 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libbase",
                 "liblog",
-                "libion",
                 "libcutils",
                 "libmvpu_cic_ci_compiler.mtk",
                 "libmvpu_pattern.mtk",
@@ -30131,32 +30137,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libmvpu_runtime_builtin_25.mtk",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/system_ext/lib64/libmvpu_runtime_builtin_25.mtk.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    system_ext_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libmvpu_runtime_pub.mtk",
     owner: "xiaomi",
     strip: {
@@ -30170,7 +30150,6 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libbase",
                 "liblog",
-                "libion",
                 "libcutils",
                 "libmvpu_cic_ci_compiler.mtk",
                 "libmvpu_pattern_pub.mtk",
@@ -30262,6 +30241,30 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libmvpuop31_mtk_nn.mtk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/libmvpuop31_mtk_nn.mtk.so",
+            ],
+            shared_libs: [
+                "libdl",
+                "liblog",
+                "libm",
+                "libc",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libmvpuop_mtk_cv.mtk",
     owner: "xiaomi",
     strip: {
@@ -30301,36 +30304,6 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libm",
                 "libc",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    system_ext_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libneuron_graph_delegate.mtk",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/system_ext/lib64/libneuron_graph_delegate.mtk.so",
-            ],
-            shared_libs: [
-                "libnativewindow",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libhidlbase",
-                "vendor.mediatek.hardware.apuware.utils@2.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
             ],
         },
     },
@@ -30404,6 +30377,31 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libneuronusdk_adapter.10.mtk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/libneuronusdk_adapter.10.mtk.so",
+            ],
+            shared_libs: [
+                "libnativewindow",
+                "libm",
+                "libdl",
+                "liblog",
+                "libc",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libneuronusdk_adapter.9.mtk",
     owner: "xiaomi",
     strip: {
@@ -30454,7 +30452,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libnir_neon_driver_ndk.mtk",
+    name: "libneuropilot_scheduling_client.mtk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -30462,13 +30460,19 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/system_ext/lib64/libnir_neon_driver_ndk.mtk.so",
+                "proprietary/system_ext/lib64/libneuropilot_scheduling_client.mtk.so",
             ],
             shared_libs: [
+                "libbase",
+                "libbinder_ndk",
+                "libcutils",
                 "liblog",
+                "libutils",
+                "vendor.mediatek.hardware.neuropilot.scheduling-V1-ndk",
+                "libc++",
+                "libc",
                 "libm",
                 "libdl",
-                "libc",
             ],
         },
     },
@@ -30571,34 +30575,6 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libbinder_ndk",
                 "android.hardware.common-V2-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    system_ext_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.apuware.apusys@1.0",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/system_ext/lib64/vendor.mediatek.hardware.apuware.apusys@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
                 "libc++",
                 "libc",
                 "libm",
@@ -30723,34 +30699,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.apuware.utils@1.0",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/system_ext/lib64/vendor.mediatek.hardware.apuware.utils@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    system_ext_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "vendor.mediatek.hardware.apuware.utils@2.0",
     owner: "xiaomi",
     strip: {
@@ -30805,34 +30753,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.apuware.xrp@1.0",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/system_ext/lib64/vendor.mediatek.hardware.apuware.xrp@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    system_ext_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "vendor.mediatek.hardware.apuware.xrp@2.0",
     owner: "xiaomi",
     strip: {
@@ -30874,6 +30794,31 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libbinder_ndk",
                 "android.hardware.common-V2-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.mediatek.hardware.neuropilot.scheduling-V1-ndk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/vendor.mediatek.hardware.neuropilot.scheduling-V1-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -31816,6 +31761,7 @@ cc_prebuilt_library_shared {
                 "libyuv",
                 "libpng",
                 "libz",
+                "libpiex",
                 "libexpat",
                 "libEGL",
                 "libGLESv2",
@@ -31823,6 +31769,52 @@ cc_prebuilt_library_shared {
                 "libminikin.xiaomi",
                 "libcom.xiaomi.ionutils",
                 "libMiPhotoFilter",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "camera/plugins/capture",
+    prefer: true,
+    device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "com.xiaomi.plugin.watermarkV2",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/camera/plugins/capture/com.xiaomi.plugin.watermarkV2.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libutils",
+                "libcamera_metadata",
+                "libcom.xiaomi.pluginutils",
+                "libcom.xiaomi.metadatautils",
+                "libcom.xiaomi.debug",
+                "com.xiaomi.camdfx",
+                "libnativewindow",
+                "libui",
+                "libEGL",
+                "libGLESv3",
+                "libpendant_wrapper",
+                "libcom.xiaomi.ionutils",
+                "libjpeg",
+                "libyuv",
+                "libpng",
+                "libz",
+                "libpiex",
+                "libexpat",
+                "libminikin.xiaomi",
                 "libc++",
                 "libc",
                 "libm",
@@ -34915,6 +34907,35 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libpendant_wrapper",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/libpendant_wrapper.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libMiPhotoFilter",
+                "libEGL",
+                "libGLESv3",
+                "libdl",
+                "libm",
+                "libz",
+                "libnativewindow",
+                "libc",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    device_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libportrait_repair_apu",
     owner: "xiaomi",
     strip: {
@@ -37501,12 +37522,11 @@ cc_prebuilt_binary {
                 "proprietary/system_ext/bin/hw/android.hardware.audio.parameter_parser.service",
             ],
             shared_libs: [
-                "android.hardware.audio.core-V3-ndk",
+                "android.hardware.audio.core-V4-ndk",
                 "av-audio-types-aidl-V3-ndk",
                 "libbase",
                 "libbinder_ndk",
                 "libmedia_helper",
-                "libmediautils",
                 "libutils",
                 "libc++",
                 "libc",
