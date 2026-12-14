@@ -29,4 +29,5 @@ $(call add-radio-file-sha1-checked,radio/sspm.img,146596f0c5c75fb2b6d06fac11ee4b
 $(call add-radio-file-sha1-checked,radio/tee.img,f2ae7ee8c2e89298ae47daeee23f61920ef82842)
 $(call add-radio-file-sha1-checked,radio/vcp.img,35712a7385b1c3ef563eaf08c5f28a59e904b85b)
 
+include $(LOCAL_PATH)/recovery-touch/Android.mk
 endif

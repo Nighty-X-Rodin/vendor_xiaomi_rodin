@@ -1,0 +1,227 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_prebuilt_binary {
+    name: "vendor.xiaomi.hw.touchfeature-service-recovery",
+    recovery: true,
+    compile_multilib: "64",
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["bin/vendor.xiaomi.hw.touchfeature-service-recovery"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "android.frameworks.sensorservice-V1-ndk_recovery_rodin",
+    stem: "android.frameworks.sensorservice-V1-ndk",
+    recovery: true,
+    compile_multilib: "64",
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib64/android.frameworks.sensorservice-V1-ndk.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "android.hardware.common-V2-ndk_recovery_rodin",
+    stem: "android.hardware.common-V2-ndk",
+    recovery: true,
+    compile_multilib: "64",
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib64/android.hardware.common-V2-ndk.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "android.hardware.common.fmq-V1-ndk_recovery_rodin",
+    stem: "android.hardware.common.fmq-V1-ndk",
+    recovery: true,
+    compile_multilib: "64",
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib64/android.hardware.common.fmq-V1-ndk.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "android.hardware.sensors-V3-ndk_recovery_rodin",
+    stem: "android.hardware.sensors-V3-ndk",
+    recovery: true,
+    compile_multilib: "64",
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib64/android.hardware.sensors-V3-ndk.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libmisight_recovery_rodin",
+    stem: "libmisight",
+    recovery: true,
+    compile_multilib: "64",
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib64/libmisight.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libsqlite_recovery_rodin",
+    stem: "libsqlite",
+    recovery: true,
+    compile_multilib: "64",
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib64/libsqlite.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libtensorflowlite_touch_c_recovery_rodin",
+    stem: "libtensorflowlite_touch_c",
+    recovery: true,
+    compile_multilib: "64",
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib64/libtensorflowlite_touch_c.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libtouchreport_recovery_rodin",
+    stem: "libtouchreport",
+    recovery: true,
+    compile_multilib: "64",
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib64/libtouchreport.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libtouchreport_alg_fts_recovery_rodin",
+    stem: "libtouchreport_alg_fts",
+    recovery: true,
+    compile_multilib: "64",
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib64/libtouchreport_alg_fts.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libtouchreport_alg_goodix_recovery_rodin",
+    stem: "libtouchreport_alg_goodix",
+    recovery: true,
+    compile_multilib: "64",
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib64/libtouchreport_alg_goodix.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libtouchreport_hal_recovery_rodin",
+    stem: "libtouchreport_hal",
+    recovery: true,
+    compile_multilib: "64",
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib64/libtouchreport_hal.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libtouchreport_sensor_recovery_rodin",
+    stem: "libtouchreport_sensor",
+    recovery: true,
+    compile_multilib: "64",
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib64/libtouchreport_sensor.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.xiaomi.hw.touchfeature-V1-ndk_recovery_rodin",
+    stem: "vendor.xiaomi.hw.touchfeature-V1-ndk",
+    recovery: true,
+    compile_multilib: "64",
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib64/vendor.xiaomi.hw.touchfeature-V1-ndk.so"],
+        },
+    },
+}
