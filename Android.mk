@@ -6,6 +6,12 @@ LOCAL_PATH := $(call my-dir)
 
 ifeq ($(TARGET_DEVICE),rodin)
 
+ifndef add-radio-file-sha1-checked
+define add-radio-file-sha1-checked
+  $(eval $(call add-radio-file-internal,$(1),$(notdir $(1))))
+endef
+endif
+
 $(call add-radio-file-sha1-checked,radio/apusys.img,d58b5fedbc0e85fb974f3d3a1b6c8b3179ef8dfe)
 $(call add-radio-file-sha1-checked,radio/audio_dsp.img,b882eb26a99ac707b48b26025bb7833ed2b153a0)
 $(call add-radio-file-sha1-checked,radio/ccu.img,12431676e2b7160b157c665d5e2f060a133fbf56)
