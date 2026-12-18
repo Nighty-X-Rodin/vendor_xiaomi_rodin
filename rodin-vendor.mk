@@ -113,6 +113,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/rodin/proprietary/odm/etc/camera/164_fc400.png:$(TARGET_COPY_OUT_ODM)/etc/camera/164_fc400.png \
     vendor/xiaomi/rodin/proprietary/odm/etc/camera/165_c_50d.png:$(TARGET_COPY_OUT_ODM)/etc/camera/165_c_50d.png \
     vendor/xiaomi/rodin/proprietary/odm/etc/camera/166_revert.png:$(TARGET_COPY_OUT_ODM)/etc/camera/166_revert.png \
+    vendor/xiaomi/rodin/proprietary/odm/etc/camera/167_cc.png:$(TARGET_COPY_OUT_ODM)/etc/camera/167_cc.png \
+    vendor/xiaomi/rodin/proprietary/odm/etc/camera/168_nc.png:$(TARGET_COPY_OUT_ODM)/etc/camera/168_nc.png \
     vendor/xiaomi/rodin/proprietary/odm/etc/camera/AIGesture/buling_1s.png:$(TARGET_COPY_OUT_ODM)/etc/camera/AIGesture/buling_1s.png \
     vendor/xiaomi/rodin/proprietary/odm/etc/camera/AIGesture/buling_2s.png:$(TARGET_COPY_OUT_ODM)/etc/camera/AIGesture/buling_2s.png \
     vendor/xiaomi/rodin/proprietary/odm/etc/camera/AIGesture/buling_3s.png:$(TARGET_COPY_OUT_ODM)/etc/camera/AIGesture/buling_3s.png \
@@ -292,6 +294,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/rodin/proprietary/odm/etc/camera/xiaomi/watermark/MiSans-Regular.ttf:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/MiSans-Regular.ttf \
     vendor/xiaomi/rodin/proprietary/odm/etc/camera/xiaomi/watermark/MiSansArabicVF.ttf:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/MiSansArabicVF.ttf \
     vendor/xiaomi/rodin/proprietary/odm/etc/camera/xiaomi/watermark/MiSansTibetanVF.ttf:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/MiSansTibetanVF.ttf \
+    vendor/xiaomi/rodin/proprietary/odm/etc/camera/xiaomi/watermark/MiSansVF.ttf:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/MiSansVF.ttf \
     vendor/xiaomi/rodin/proprietary/odm/etc/camera/xiaomi/watermark/Noto-COLRv1-emojicompat.ttf:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/Noto-COLRv1-emojicompat.ttf \
     vendor/xiaomi/rodin/proprietary/odm/etc/camera/xiaomi/watermark/Oxanium-Medium.ttf:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/Oxanium-Medium.ttf \
     vendor/xiaomi/rodin/proprietary/odm/etc/camera/xiaomi/watermark/ic_cv_film_logo.png:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/ic_cv_film_logo.png \
@@ -395,6 +398,9 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/rodin/proprietary/odm/etc/camera/xiaomi/watermark/ic_wp_wuhan.webp:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/ic_wp_wuhan.webp \
     vendor/xiaomi/rodin/proprietary/odm/etc/camera/xiaomi/watermark/ic_wp_zhang_jia_jie.webp:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/ic_wp_zhang_jia_jie.webp \
     vendor/xiaomi/rodin/proprietary/odm/etc/camera/xiaomi/watermark/noise_logo.png:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/noise_logo.png \
+    vendor/xiaomi/rodin/proprietary/odm/etc/camera/xiaomi/watermark/oxanium_bold.ttf:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/oxanium_bold.ttf \
+    vendor/xiaomi/rodin/proprietary/odm/etc/camera/xiaomi/watermark/oxanium_medium.ttf:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/oxanium_medium.ttf \
+    vendor/xiaomi/rodin/proprietary/odm/etc/camera/xiaomi/watermark/oxanium_regular.ttf:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/oxanium_regular.ttf \
     vendor/xiaomi/rodin/proprietary/odm/etc/camera/xiaomiSceneDetection.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomiSceneDetection.xml \
     vendor/xiaomi/rodin/proprietary/odm/etc/charger/BAA_config_common.json:$(TARGET_COPY_OUT_ODM)/etc/charger/BAA_config_common.json \
     vendor/xiaomi/rodin/proprietary/odm/etc/charger/BAA_config_rodin.json:$(TARGET_COPY_OUT_ODM)/etc/charger/BAA_config_rodin.json \
@@ -1915,20 +1921,19 @@ PRODUCT_PACKAGES += \
     vpp_hdrmeta_handler_plugin \
     xiaomi.system.hypsys.common-V1-ndk \
     libMiVideoFilter \
+    libaed \
     libapu_mdw_ext.mtk \
     libapuwareaiste.mtk \
-    libapuwareapusys.mtk \
     libapuwareapusys_v2.mtk \
     libapuwarehmp.mtk \
-    libapuwareutils.mtk \
     libapuwareutils_v2.mtk \
-    libapuwarexrp.mtk \
     libapuwarexrp_v2.mtk \
     libarmnn_ndk.mtk \
     libcmdl_ndk.mtk \
     libmvpu_cic_ci_compiler.mtk \
     libmvpu_cic_ci_compiler_25.mtk \
     libmvpu_cic_ci_compiler_30.mtk \
+    libmvpu_cic_ci_compiler_31.mtk \
     libmvpu_clc_14_mvpu_debuginfo_25.mtk \
     libmvpu_clc_14_mvpu_elf_25.mtk \
     libmvpu_clc_14_mvpu_utility_25.mtk \
@@ -1943,45 +1948,45 @@ PRODUCT_PACKAGES += \
     libmvpu_engine_25.mtk \
     libmvpu_engine_25_pub.mtk \
     libmvpu_engine_30.mtk \
+    libmvpu_engine_31.mtk \
     libmvpu_engine_pub.mtk \
     libmvpu_pattern.mtk \
     libmvpu_pattern_25.mtk \
     libmvpu_pattern_25_pub.mtk \
     libmvpu_pattern_30.mtk \
+    libmvpu_pattern_31.mtk \
     libmvpu_pattern_pub.mtk \
     libmvpu_runtime.mtk \
     libmvpu_runtime_25.mtk \
     libmvpu_runtime_25_pub.mtk \
     libmvpu_runtime_30.mtk \
     libmvpu_runtime_builtin.mtk \
-    libmvpu_runtime_builtin_25.mtk \
     libmvpu_runtime_pub.mtk \
     libmvpuop25_mtk_cv.mtk \
     libmvpuop25_mtk_nn.mtk \
     libmvpuop30_mtk_nn.mtk \
+    libmvpuop31_mtk_nn.mtk \
     libmvpuop_mtk_cv.mtk \
     libmvpuop_mtk_nn.mtk \
-    libneuron_graph_delegate.mtk \
     libneuron_sys_util.mtk \
     libneuronservice_adapter.mtk \
+    libneuronusdk_adapter.10.mtk \
     libneuronusdk_adapter.9.mtk \
     libneuronusdk_adapter.mtk \
-    libnir_neon_driver_ndk.mtk \
+    libneuropilot_scheduling_client.mtk \
     libtfa98xx_cal \
     libtflite_mtk.mtk \
     vendor.mediatek.hardware.apuware.aiste-V1-ndk \
     vendor.mediatek.hardware.apuware.apusys-V5-ndk \
-    vendor.mediatek.hardware.apuware.apusys@1.0 \
     vendor.mediatek.hardware.apuware.apusys@2.0 \
     vendor.mediatek.hardware.apuware.apusys@2.1 \
     vendor.mediatek.hardware.apuware.hmp@1.0 \
     vendor.mediatek.hardware.apuware.utils-V1-ndk \
-    vendor.mediatek.hardware.apuware.utils@1.0 \
     vendor.mediatek.hardware.apuware.utils@2.0 \
     vendor.mediatek.hardware.apuware.xrp-V1-ndk \
-    vendor.mediatek.hardware.apuware.xrp@1.0 \
     vendor.mediatek.hardware.apuware.xrp@2.0 \
     vendor.mediatek.hardware.neuropilot.neuronservice-V1-ndk \
+    vendor.mediatek.hardware.neuropilot.scheduling-V1-ndk \
     anc.hal \
     com.xiaomi.plugin.arcrawhdr \
     com.xiaomi.plugin.arcsoftsr \
@@ -2008,6 +2013,7 @@ PRODUCT_PACKAGES += \
     com.xiaomi.plugin.swflip \
     com.xiaomi.plugin.swjpegencode \
     com.xiaomi.plugin.watermark \
+    com.xiaomi.plugin.watermarkV2 \
     com.xiaomi.plugin.heifedit \
     com.xiaomi.plugin.hwjpeg \
     com.xiaomi.plugin.hwproc \
@@ -2104,6 +2110,7 @@ PRODUCT_PACKAGES += \
     libmpbase \
     libmt_mitee \
     libpaperMode \
+    libpendant_wrapper \
     libportrait_repair_apu \
     librfs_warp \
     librhytheyecare \
