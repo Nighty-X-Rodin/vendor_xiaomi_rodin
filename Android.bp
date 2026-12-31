@@ -41327,3 +41327,67 @@ install_symlink {
     installed_location: "lib64/rodinsc820csultra_mipi_raw_tuning.so",
     symlink_target: "/vendor/lib64/mt6899/rodinsc820csultra_mipi_raw_tuning.so",
 }
+
+android_app_import {
+    name: "HotwordEnrollmentXGoogleRISCV_WIDEBAND",
+    owner: "xiaomi",
+    apk: "proprietary/product/priv-app/HotwordEnrollmentXGoogleRISCV_WIDEBAND/HotwordEnrollmentXGoogleRISCV_WIDEBAND.apk",
+    presigned: true,
+    preprocessed: true,
+    privileged: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    product_specific: true,
+    required: [
+        "privapp-permissions-hotword-rodin.xml",
+        "com.android.hotwordenrollment.common.util",
+    ],
+}
+
+android_app_import {
+    name: "HotwordEnrollmentYGoogleRISCV_WIDEBAND",
+    owner: "xiaomi",
+    apk: "proprietary/product/priv-app/HotwordEnrollmentYGoogleRISCV_WIDEBAND/HotwordEnrollmentYGoogleRISCV_WIDEBAND.apk",
+    presigned: true,
+    preprocessed: true,
+    privileged: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    product_specific: true,
+    required: [
+        "privapp-permissions-hotword-rodin.xml",
+        "com.android.hotwordenrollment.common.util",
+    ],
+}
+
+dex_import {
+    name: "com.android.hotwordenrollment.common.util",
+    owner: "xiaomi",
+    jars: [
+        "proprietary/system_ext/framework/com.android.hotwordenrollment.common.util.jar",
+    ],
+    system_ext_specific: true,
+    required: [
+        "com.android.hotwordenrollment.common.util.xml",
+    ],
+}
+
+prebuilt_etc {
+    name: "com.android.hotwordenrollment.common.util.xml",
+    owner: "xiaomi",
+    src: "proprietary/system_ext/etc/permissions/com.android.hotwordenrollment.common.util.xml",
+    sub_dir: "permissions",
+    filename_from_src: true,
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-hotword-rodin.xml",
+    owner: "xiaomi",
+    src: "proprietary/product/etc/permissions/privapp-permissions-hotword-rodin.xml",
+    sub_dir: "permissions",
+    filename_from_src: true,
+    product_specific: true,
+}

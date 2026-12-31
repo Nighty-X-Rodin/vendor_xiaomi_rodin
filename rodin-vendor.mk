@@ -2709,3 +2709,10 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_BOOT_JARS += \
     camerax-vendor-extensions
+
+PRODUCT_PACKAGES += \
+    HotwordEnrollmentXGoogleRISCV_WIDEBAND \
+    HotwordEnrollmentYGoogleRISCV_WIDEBAND \
+    com.android.hotwordenrollment.common.util \
+    com.android.hotwordenrollment.common.util.xml \
+    privapp-permissions-hotword-rodin.xml
